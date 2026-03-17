@@ -12,6 +12,6 @@
     "discord-math": "^1.0.5",
     "discord.js": "^12.3.1",
     "dotenv": "^8.2.0",
-    "quick.db": "^7.1.2"
+    "quick.db": "^7.1.3"
   }
 }
